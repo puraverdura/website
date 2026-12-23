@@ -118,50 +118,50 @@
 			</li>
 			<li>
 				<a
-					href="https://wordpress.puraverdura.ch/wp-content/uploads/PuraVerdura_Jahresbericht_2024_SCREEN.pdf"
+					href="https://www.puraverdura.ch/documents/PuraVerdura_Jahresbericht_2024_SCREEN.pdf"
 					>Jahresbericht 2024 »</a
 				>
 			</li>
 
 			<li>
 				<a
-					href="https://www.puraverdura.ch/wp-content/uploads/PuraVerdura_Jahresbericht_2023_Screen.pdf"
+					href="https://www.puraverdura.ch/documents/PuraVerdura_Jahresbericht_2023_Screen.pdf"
 					>Jahresbericht 2023 »</a
 				>
 			</li>
 			<li>
 				<a
-					href="https://www.puraverdura.ch/wp-content/uploads/PuraVerdura_Jahresbericht_2022_DEF_Screen.pdf"
+					href="https://www.puraverdura.ch/documents/PuraVerdura_Jahresbericht_2022_DEF_Screen.pdf"
 					>Jahresbericht 2022 »</a
 				>
 			</li>
 			<li>
 				<a
-					href="https://www.puraverdura.ch/wp-content/uploads/2021-Jahresbericht-Pura-Verdura.pdf"
+					href="https://www.puraverdura.ch/documents/2021-Jahresbericht-Pura-Verdura.pdf"
 					>Jahresbericht 2021 »</a
 				>
 			</li>
 			<li>
 				<a
-					href="https://www.puraverdura.ch/wp-content/uploads/2020-Jahresbericht-Pura-Verdura.pdf"
+					href="https://www.puraverdura.ch/documents/2020-Jahresbericht-Pura-Verdura.pdf"
 					>Jahresbericht 2020/2019 »</a
 				>
 			</li>
 			<li>
 				<a
-					href="https://wordpress.puraverdura.ch/wp-content/uploads/Statuten-PuraVerdura-2024.pdf"
+					href="https://www.puraverdura.ch/documents/Statuten-PuraVerdura-2024.pdf"
 					>Statuten »</a
 				>
 			</li>
 			<li>
 				<a
-					href="https://www.puraverdura.ch/wp-content/uploads/Betriebsreglement-Pura-Verdura-2022-05-24.pdf"
+					href="https://www.puraverdura.ch/documents/Betriebsreglement-Pura-Verdura-2022-05-24.pdf"
 					>Betriebsreglement »</a
 				>
 			</li>
 			<li>
 				<a
-					href="https://wordpress.puraverdura.ch/wp-content/uploads/FAQ_Pura-Verdura.pdf"
+					href="https://www.puraverdura.ch/documents/FAQ_Pura-Verdura.pdf"
 					>FAQ »</a
 				>
 			</li>
