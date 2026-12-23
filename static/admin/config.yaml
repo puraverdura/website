@@ -4,8 +4,8 @@ backend:
   branch: main
   base_url: https://puraverdura-sveltia-cms-auth.it-d9a.workers.dev/
 
-media_folder: src/images # folder where user uploaded files should go
-public_folder: /images
+media_folder: static/documents # folder where user uploaded files should go
+public_folder: /documents
 
 search: false
 
